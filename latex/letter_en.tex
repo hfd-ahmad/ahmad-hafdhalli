@@ -1,0 +1,190 @@
+
+%------------------------------------------------------------------------------
+% Cover letter in LaTeX (same layout as the CV)
+% Based on the original CV of Ahmad Hafdhalli
+%------------------------------------------------------------------------------
+
+\documentclass[A4,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{ragged2e}
+\usepackage{pdfpages}
+\usepackage{graphicx}
+\input{glyphtounicode}
+
+%-----FONT-------------------------------------------------------------
+
+\usepackage{palatino}
+
+%-----PAGE SETUP-------------------------------------------------------
+
+\addtolength{\oddsidemargin}{-1cm}
+\addtolength{\evensidemargin}{-1cm}
+\addtolength{\textwidth}{2cm}
+\addtolength{\topmargin}{-1.9cm}
+\addtolength{\textheight}{4.3cm}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0cm}
+
+%-----SECTIONS FORMATTING----------------------------------------------
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+%-----CUSTOM COMMANDS--------------------------------------------------
+
+\newcommand{\CVItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\CVSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \small#3 & \small #4 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\CVSubSubheading}[2]{
+  \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \text{\small#1} & \text{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\CVSubItem}[1]{\CVItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{
+  $\vcenter{\hbox{\tiny$\bullet$}}$
+}
+
+\newcommand{\CVSubHeadingListStart}{
+  \begin{itemize}[leftmargin=0.5cm, label={}]
+}
+\newcommand{\CVSubHeadingListEnd}{\end{itemize}}
+\newcommand{\CVItemListStart}{\begin{itemize}}
+\newcommand{\CVItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%------------------------------------------------------------------------------
+% CV STARTS HERE
+%------------------------------------------------------------------------------
+
+\begin{document}
+
+%-----HEADER-----------------------------------------------------------
+
+\begin{minipage}[c]{0.05\textwidth}
+\-\
+\end{minipage}
+\begin{minipage}[c]{0.2\textwidth}
+\begin{tikzpicture}
+    \clip (0,0) circle (1.5cm);
+    \node at (0,-.13) {
+      \includegraphics[width=3.1cm]{Ahmad.jpeg}
+    };
+\end{tikzpicture}
+\hfill\vline\hfill
+\end{minipage}
+\begin{minipage}[c]{0.4\textwidth}
+    \textbf{\Huge {Ahmad Hafdhalli}} \\ \vspace{5pt}
+
+    \textbf{\small Engineering apprentice in scientific computing and numerical simulation at Naval Group}\\[5pt]
+
+    \small{0668549962} \\
+    \href{mailto:hafdhallia@gmail.com}
+    {\underline{Hafdhallia@gmail.com}}\\
+    \href{https://linkedin.com/in/ahmad-hafdhalli}
+    {\underline{linkedin.com/in/ahmad-hafdhalli}}\\
+    \underline{Driving licence} (B)
+\end{minipage}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+%-----LETTER-----------------------------------------------------------
+
+\vspace{0.35cm}
+\small
+\begin{flushright}
+\textbf{Bombardier} -- Advanced Aerodynamics \& HPC team\\
+Administrative Centre, Dorval (QC) H4S 1Y9, Canada\\[4pt]
+Toulouse, 26 November 2026
+\end{flushright}
+
+\vspace{0.1cm}
+\textbf{Subject:} application -- \emph{Professional, Engineering -- Aerospace CFD Software Developer --
+Advanced Aerodynamics \& HPC} (Job ID 14951)
+
+\vspace{0.25cm}
+\justifying
+Dear Hiring Team,
+
+\vspace{0.15cm}
+During my internship at CNRS, I learnt a simple thing: a simulation is only useful if people can trust it.
+Today I am an engineering apprentice at Naval Group, where I help validate compressible flow models.
+In aerospace, this need for trust is even stronger, and Bombardier builds its own high-fidelity CFD tools
+and checks them against wind-tunnel and flight-test data. This is the kind of team I want to grow in,
+in Montréal, where I can work every day in French and in English.
+
+\vspace{0.15cm}
+Here is how my background matches your job ad, point by point:
+\begin{itemize}[leftmargin=0.5cm, itemsep=1pt, topsep=3pt]
+  \item \textbf{Compressible CFD and validation:} at Naval Group (2026--2029), I work on the validation of
+  compressible CFD models and on verification and validation (V\&V): mesh convergence studies and
+  comparison of results with reference data.
+  \item \textbf{Navier-Stokes and numerical methods:} at ENSEEIHT, in the Fluid Mechanics, Energy and
+  Environment programme, I study the Navier-Stokes equations, turbulence, discretisation and time
+  integration.
+  \item \textbf{Data versus models:} at CNRS-LCC, I automated a calorimetry measurement chain
+  (NTC and PT100 sensors, Arduino, Python), calibrated the sensors and compared my measurements with a
+  thermal model. In a project during my DUT, I measured the menthol content of an e-liquid (HPLC, mass
+  spectrometry) with a calibration curve and an uncertainty budget. I know what good reference data
+  looks like, and what it costs to get it.
+  \item \textbf{C++ and Python:} I use Python every day (NumPy, Pandas, Matplotlib, a data acquisition
+  GUI) and I am improving my C and C++ during my engineering studies.
+  \item \textbf{Linux, HPC and Git:} I work on Linux with Git, and I am learning parallel computing
+  (MPI, OpenMP) and automated testing for my own scripts.
+  \item \textbf{French and English:} French is my native language and my English is at C1 level.
+\end{itemize}
+
+\vspace{0.1cm}
+In one sentence: \textbf{``I connect physical measurement and numerical simulation to build CFD tools
+that engineers can trust.''}
+
+\vspace{0.15cm}
+I know that this position requires a PhD, and I do not have one: I am in the first year of my engineering
+degree. So I see this job as my target after I graduate in 2029, possibly after a PhD in CFD. Talking with
+your team would help me prepare the next three years in the right way: my HPC courses, my final-year
+project, and maybe an internship with you during my planned mobility in Montréal in 2028.
+
+\vspace{0.15cm}
+I would be glad to meet you for an interview, online if that is easier for you.
+Thank you for your time and consideration.
+
+\vspace{0.15cm}
+Yours faithfully,
+
+\vspace{0.2cm}
+\begin{flushright}
+\textbf{Ahmad Hafdhalli}
+\end{flushright}
+
+%------------------------------------------------------------------------------
+\end{document}

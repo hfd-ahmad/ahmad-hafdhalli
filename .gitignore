@@ -1,0 +1,8 @@
+latex/*.aux
+latex/*.log
+latex/*.out
+latex/*.pdf
+latex/original/*.pdf
+.DS_Store
+Thumbs.db
+eportfolio-site.zip

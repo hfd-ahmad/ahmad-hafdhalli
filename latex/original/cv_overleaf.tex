@@ -1,0 +1,233 @@
+
+%------------------------------------------------------------------------------
+% CV in Latex
+% Based on the original CV of Ahmad Hafdhalli
+%------------------------------------------------------------------------------
+
+\documentclass[A4,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{ragged2e}
+\usepackage{pdfpages}
+\usepackage{graphicx}
+\input{glyphtounicode}
+
+%-----FONT-------------------------------------------------------------
+
+\usepackage{palatino}
+
+%-----PAGE SETUP-------------------------------------------------------
+
+\addtolength{\oddsidemargin}{-1cm}
+\addtolength{\evensidemargin}{-1cm}
+\addtolength{\textwidth}{2cm}
+\addtolength{\topmargin}{-1cm}
+\addtolength{\textheight}{2cm}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0cm}
+
+%-----SECTIONS FORMATTING----------------------------------------------
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+%-----CUSTOM COMMANDS--------------------------------------------------
+
+\newcommand{\CVItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\CVSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \small#3 & \small #4 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\CVSubSubheading}[2]{
+  \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \text{\small#1} & \text{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\CVSubItem}[1]{\CVItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{
+  $\vcenter{\hbox{\tiny$\bullet$}}$
+}
+
+\newcommand{\CVSubHeadingListStart}{
+  \begin{itemize}[leftmargin=0.5cm, label={}]
+}
+\newcommand{\CVSubHeadingListEnd}{\end{itemize}}
+\newcommand{\CVItemListStart}{\begin{itemize}}
+\newcommand{\CVItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%------------------------------------------------------------------------------
+% CV STARTS HERE
+%------------------------------------------------------------------------------
+
+\begin{document}
+
+%-----HEADER-----------------------------------------------------------
+
+\begin{minipage}[c]{0.05\textwidth}
+\-\
+\end{minipage}
+\begin{minipage}[c]{0.2\textwidth}
+\begin{tikzpicture}
+    \clip (0,0) circle (1.5cm);
+    \node at (0,-.13) {
+      \includegraphics[width=3.1cm]{Ahmad.jpeg}
+    };
+\end{tikzpicture}
+\hfill\vline\hfill
+\end{minipage}
+\begin{minipage}[c]{0.4\textwidth}
+    \textbf{\Huge {Ahmad Hafdhalli}} \\ \vspace{5pt}
+
+    \textbf{\small Alternant en Calculs scientifiques et simulation numérique chez Naval Group}\\[5pt]
+
+    \small{0668549962} \\
+    \href{mailto:hafdhallia@gmail.com}
+    {\underline{Hafdhallia@gmail.com}}\\
+    \href{https://linkedin.com/in/ahmad-hafdhalli}
+    {\underline{linkedin.com/in/ahmad-hafdhalli}}\\
+    Titulaire du \underline{Permis B}
+\end{minipage}
+
+%-----SUMMARY----------------------------------------------------------
+
+\begin{itemize}[leftmargin=0.5cm, label={}]
+    \item \justifying \small{
+    Alternant chez Naval Group en calculs scientifiques et
+    simulation numérique, admis à l’ENSEEIHT en spécialité
+    \textbf{Mécanique des Fluides, Énergétique et Environnement}.
+    Titulaire d’un DUT Mesures Physiques, j’ai acquis une première
+    expérience au CNRS-LCC dans le développement d’outils Python,
+    l’automatisation de mesures calorimétriques, l’acquisition de
+    données et la modélisation thermique. Mon parcours associe
+    programmation scientifique, instrumentation et analyse de
+    phénomènes physiques.
+    }
+\end{itemize}
+
+%-----EDUCATION--------------------------------------------------------
+
+\section{Education}
+\CVSubHeadingListStart
+
+\CVSubheading
+{Cycle Ingénieur $|$ \emph{Mécanique des Fluides, Énergétique \& Environ.}}
+{Sept. 2026 -- Sept. 2029}
+{ENSEEIHT}
+{Toulouse, France}
+
+\vspace{0.3cm}
+
+\CVSubheading
+{DUT Mesures Physiques}
+{Sept. 2023 -- Juin 2025}
+{IUT Paul Sabatier}
+{Toulouse, France}
+
+\CVSubHeadingListEnd
+
+\vspace{0.1cm}
+
+%-----WORK EXPERIENCE--------------------------------------------------
+
+\section{Experience professionnelle}
+\CVSubHeadingListStart
+
+\CVSubheading
+{Stage : création d'une interface et automatisation de mesures calorimétriques}
+{Avril -- Juin 2025}
+{CNRS-LCC}
+{Toulouse, France}
+
+\vspace{0.3cm}
+
+\CVItemListStart
+
+\CVItem{Développement d’un outil Python pour l’acquisition,
+le traitement et la modélisation thermique de systèmes instrumentés}
+
+\CVItem{Utilisation de \textbf{microcontrôleurs} et d’Arduino IDE
+pour l’acquisition de données issues de capteurs de température
+(\textbf{sondes NTC}, \textbf{PT100}, etc.)}
+
+\CVItem{Mise en place d’un protocole de calibration et confrontation
+des résultats expérimentaux aux modèles physiques, en gérant
+l’organisation et l’avancement du travail expérimental}
+
+\CVItemListEnd
+
+\CVSubHeadingListEnd
+
+\vspace{0.1cm}
+
+%-----SKILLS-----------------------------------------------------------
+
+
+\section{Compétences}
+\justifying
+\CVSubHeadingListStart
+
+\CVSubheading
+{Programmation scientifique}{}{Python (NumPy, Pandas, Matplotlib), C, automatisation et traitement de données}{}
+
+\CVSubheading
+{Modélisation et analyse}{}{Modélisation thermique, analyse de données expérimentales et interprétation de résultats}{}
+
+\CVSubheading
+{Mécanique des fluides et énergétique}{}{Connaissances acquises dans le cadre de la formation d'ingénieur à l'ENSEEIHT}{}
+
+\CVSubheading
+{Instrumentation et mesures}{}{Acquisition de données, capteurs de température (NTC, PT100), calibration}{}
+
+\CVSubheading
+{Outils techniques}{}{Microcontrôleurs, Arduino IDE}{}
+
+\CVSubHeadingListEnd
+
+
+\vspace{0.1cm}
+
+%-----SOFT SKILLS------------------------------------------------------
+
+\section{Savoir-Faire/Être}
+\begin{itemize}[leftmargin=0.5cm, label={}]
+    \small{\item{
+      \textbf{Langages :} Français (natif), Anglais (C1),
+      Espagnol (A2)\\
+      \textbf{Basketball :} 5 ans en club\\
+      \textbf{Qualités :} Intuitif, curieux, autonome,
+      esprit d’équipe
+    }}
+\end{itemize}
+
+\clearpage
+
+%------------------------------------------------------------------------------
+\end{document}

@@ -1,0 +1,187 @@
+
+%------------------------------------------------------------------------------
+% Cover letter in LaTeX (same layout as the CV)
+% Based on the original CV of Ahmad Hafdhalli
+%------------------------------------------------------------------------------
+
+\documentclass[A4,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{ragged2e}
+\usepackage{pdfpages}
+\usepackage{graphicx}
+\input{glyphtounicode}
+
+%-----FONT-------------------------------------------------------------
+
+\usepackage{palatino}
+
+%-----PAGE SETUP-------------------------------------------------------
+
+\addtolength{\oddsidemargin}{-1cm}
+\addtolength{\evensidemargin}{-1cm}
+\addtolength{\textwidth}{2cm}
+\addtolength{\topmargin}{-1.9cm}
+\addtolength{\textheight}{4.3cm}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0cm}
+
+%-----SECTIONS FORMATTING----------------------------------------------
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+%-----CUSTOM COMMANDS--------------------------------------------------
+
+\newcommand{\CVItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\CVSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \small#3 & \small #4 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\CVSubSubheading}[2]{
+  \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \text{\small#1} & \text{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\CVSubItem}[1]{\CVItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{
+  $\vcenter{\hbox{\tiny$\bullet$}}$
+}
+
+\newcommand{\CVSubHeadingListStart}{
+  \begin{itemize}[leftmargin=0.5cm, label={}]
+}
+\newcommand{\CVSubHeadingListEnd}{\end{itemize}}
+\newcommand{\CVItemListStart}{\begin{itemize}}
+\newcommand{\CVItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%------------------------------------------------------------------------------
+% CV STARTS HERE
+%------------------------------------------------------------------------------
+
+\begin{document}
+
+%-----HEADER-----------------------------------------------------------
+
+\begin{minipage}[c]{0.05\textwidth}
+\-\
+\end{minipage}
+\begin{minipage}[c]{0.2\textwidth}
+\begin{tikzpicture}
+    \clip (0,0) circle (1.5cm);
+    \node at (0,-.13) {
+      \includegraphics[width=3.1cm]{Ahmad.jpeg}
+    };
+\end{tikzpicture}
+\hfill\vline\hfill
+\end{minipage}
+\begin{minipage}[c]{0.4\textwidth}
+    \textbf{\Huge {Ahmad Hafdhalli}} \\ \vspace{5pt}
+
+    \textbf{\small Alternant en Calculs scientifiques et simulation numérique chez Naval Group}\\[5pt]
+
+    \small{0668549962} \\
+    \href{mailto:hafdhallia@gmail.com}
+    {\underline{Hafdhallia@gmail.com}}\\
+    \href{https://linkedin.com/in/ahmad-hafdhalli}
+    {\underline{linkedin.com/in/ahmad-hafdhalli}}\\
+    Titulaire du \underline{Permis B}
+\end{minipage}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+%-----LETTER-----------------------------------------------------------
+
+\vspace{0.35cm}
+\small
+\begin{flushright}
+\textbf{Bombardier} -- Équipe Advanced Aerodynamics \& HPC\\
+Centre administratif, Dorval (QC) H4S 1Y9, Canada\\[4pt]
+Toulouse, le 26 novembre 2026
+\end{flushright}
+
+\vspace{0.1cm}
+\textbf{Objet :} candidature -- \emph{Professional, Engineering -- Aerospace CFD Software Developer --
+Advanced Aerodynamics \& HPC} (Job ID 14951)
+
+\vspace{0.25cm}
+\justifying
+Madame, Monsieur,
+
+\vspace{0.15cm}
+Mon stage au CNRS m'a appris une chose simple : une simulation n'a de valeur que si l'on peut lui faire
+confiance. Aujourd'hui apprenti chez Naval Group, je valide des modèles de mécanique des fluides
+compressibles. L'aéronautique est le domaine où cette exigence est la plus forte, et Bombardier développe
+ses propres outils CFD haute fidélité qu'il confronte à la soufflerie et aux essais en vol. C'est dans ce type
+d'équipe, à Montréal et dans un environnement bilingue, que je veux construire ma carrière.
+
+\vspace{0.15cm}
+Voici comment mon parcours répond, point par point, à votre offre :
+\begin{itemize}[leftmargin=0.5cm, itemsep=1pt, topsep=3pt]
+  \item \textbf{CFD compressible et validation :} chez Naval Group (2026--2029), je travaille sur la validation
+  de modèles CFD compressibles et sur la vérification et validation (V\&V) des simulations : convergence en
+  maillage, comparaison des résultats avec des données de référence.
+  \item \textbf{Navier-Stokes et méthodes numériques :} à l'ENSEEIHT, en filière Mécanique des Fluides,
+  Énergétique et Environnement, j'étudie les équations de Navier-Stokes, la turbulence, la discrétisation
+  et l'intégration en temps.
+  \item \textbf{Comparaison données / modèles :} au CNRS-LCC, j'ai automatisé une chaîne de mesure
+  calorimétrique (capteurs NTC et PT100, Arduino, Python), calibré les capteurs et comparé les mesures
+  à un modèle thermique. Lors d'un projet de DUT sur le dosage du menthol (HPLC, spectrométrie de masse),
+  j'ai construit une courbe d'étalonnage et un bilan d'incertitudes. Je sais donc ce que vaut une donnée
+  de référence.
+  \item \textbf{C++ et Python :} Python au quotidien (NumPy, Pandas, Matplotlib, interface d'acquisition) ;
+  C et C++, que je renforce pendant ma formation.
+  \item \textbf{Linux, HPC, Git :} je travaille sous Linux et avec Git, et je me forme au calcul parallèle
+  (MPI, OpenMP) et aux tests automatisés de mes scripts.
+  \item \textbf{Français et anglais :} français langue maternelle, anglais niveau C1.
+\end{itemize}
+
+\vspace{0.1cm}
+Ma proposition de valeur résume ce parcours : \textbf{« Je fais le lien entre la mesure physique et la
+simulation numérique pour développer des outils CFD fiables, auxquels les ingénieurs peuvent se fier. »}
+
+\vspace{0.15cm}
+Je sais que ce poste demande un doctorat, que je n'ai pas : je suis en première année de cycle ingénieur.
+Ce poste est donc ma cible après mon diplôme, en 2029, éventuellement après une thèse en CFD. Un échange
+avec votre équipe m'aiderait à bien préparer ces trois années : choix des cours de HPC, projet de fin
+d'études, et peut-être un stage chez vous pendant ma mobilité prévue à Montréal en 2028.
+
+\vspace{0.15cm}
+Je serais heureux de vous présenter mon parcours lors d'un entretien, y compris en visioconférence.
+Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.
+
+\vspace{0.3cm}
+\begin{flushright}
+\textbf{Ahmad Hafdhalli}
+\end{flushright}
+
+%------------------------------------------------------------------------------
+\end{document}

@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Ahmad Hafdhalli</title>
+  <meta name="description" content="Two projects in measurement and data analysis, and how they connect to CFD.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#0f7c8c"/><path d="M5 18c4-6 8-6 11-2s7 4 11-2" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M5 23c4-4 8-4 11-1s7 3 11-1" stroke="#e07a2f" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>Ahmad Hafdhalli</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <ul>
+        <li><a href="index.html">Welcome</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="career.html">Career</a></li>
+        <li><a href="mobility.html">Mobility</a></li>
+        <li><a href="passions.html">Passions</a></li>
+        <li><a href="civic-engagement.html">Civic Engagement</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <svg class="streamlines" viewBox="0 0 1200 300" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="#7fd3dd" stroke-width="1.4"><path d="M0 60 C300 40 500 120 700 110 S1000 40 1200 70"/><path d="M0 100 C300 80 520 160 720 150 S1000 80 1200 110"/><path d="M0 140 C300 125 540 200 740 190 S1000 120 1200 150"/><path d="M0 180 C300 170 560 240 760 230 S1000 165 1200 190"/><path d="M0 220 C300 215 580 280 780 270 S1000 210 1200 230"/></g></svg>
+      <div class="wrap">
+        <span class="eyebrow">In my field of expertise</span>
+        <h1>Projects</h1>
+        <p>Two projects where I learnt to measure carefully, compare data with a model and question my own results. This is the base of my work on CFD validation today.</p>
+      </div>
+    </section>
+    <section class="section" style="padding-top:40px">
+      <div class="wrap">
+
+        <!-- ============ PROJECT 1 ============ -->
+        <article class="card project" id="calorimetry">
+          <div class="project-head">
+            <div>
+              <span class="eyebrow" style="color:var(--accent)">Project 1 · Internship</span>
+              <h2>Automated measurement chain for calorimetry</h2>
+            </div>
+            <p class="meta">CNRS – Laboratoire de Chimie de Coordination (LCC), Toulouse<br>April – June 2025 · end-of-DUT internship</p>
+          </div>
+
+          <figure class="diagram">
+            <svg viewBox="0 0 900 230" role="img" aria-labelledby="d1t d1d">
+              <title id="d1t">Measurement chain diagram</title>
+              <desc id="d1d">Temperature sensors NTC and PT100 send a signal to a conditioning stage, then to an Arduino microcontroller with an analog-to-digital converter, then over a USB serial link to a Python application on the PC that shows live plots, saves CSV files and compares data with a thermal model. Calibration against a reference thermometer feeds back into the Python application.</desc>
+              <defs>
+                <marker id="ar1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3d5468"/></marker>
+              </defs>
+              <g font-family="system-ui, sans-serif" font-size="14" fill="#12263a">
+                <rect x="10" y="50" width="150" height="90" rx="12" fill="#fcefe4" stroke="#e07a2f"/>
+                <text x="85" y="82" text-anchor="middle" font-weight="700">Sensors</text>
+                <text x="85" y="104" text-anchor="middle" font-size="12">NTC thermistors</text>
+                <text x="85" y="122" text-anchor="middle" font-size="12">PT100 probes</text>
+
+                <rect x="200" y="50" width="150" height="90" rx="12" fill="#fff" stroke="#3d5468"/>
+                <text x="275" y="82" text-anchor="middle" font-weight="700">Conditioning</text>
+                <text x="275" y="104" text-anchor="middle" font-size="12">voltage divider /</text>
+                <text x="275" y="122" text-anchor="middle" font-size="12">bridge, filtering</text>
+
+                <rect x="390" y="50" width="150" height="90" rx="12" fill="#fff" stroke="#3d5468"/>
+                <text x="465" y="82" text-anchor="middle" font-weight="700">Arduino</text>
+                <text x="465" y="104" text-anchor="middle" font-size="12">ADC, sampling,</text>
+                <text x="465" y="122" text-anchor="middle" font-size="12">cycle control</text>
+
+                <rect x="580" y="30" width="310" height="130" rx="12" fill="#e3f3f5" stroke="#0f7c8c"/>
+                <text x="735" y="60" text-anchor="middle" font-weight="700">Python application (PC)</text>
+                <text x="735" y="84" text-anchor="middle" font-size="12">conversion to °C · live plots</text>
+                <text x="735" y="104" text-anchor="middle" font-size="12">automated measurement cycles</text>
+                <text x="735" y="124" text-anchor="middle" font-size="12">CSV export · thermal model fit</text>
+                <text x="735" y="144" text-anchor="middle" font-size="12">model vs measurement plots</text>
+
+                <line x1="160" y1="95" x2="198" y2="95" stroke="#3d5468" stroke-width="2" marker-end="url(#ar1)"/>
+                <line x1="350" y1="95" x2="388" y2="95" stroke="#3d5468" stroke-width="2" marker-end="url(#ar1)"/>
+                <line x1="540" y1="95" x2="578" y2="95" stroke="#3d5468" stroke-width="2" marker-end="url(#ar1)"/>
+                <text x="559" y="86" text-anchor="middle" font-size="11" fill="#6b7f90">USB</text>
+
+                <rect x="200" y="175" width="340" height="44" rx="10" fill="#fff" stroke="#e07a2f" stroke-dasharray="5 4"/>
+                <text x="370" y="202" text-anchor="middle" font-size="12">Calibration: reference thermometer, fixed points</text>
+                <path d="M540 197 H735 V162" fill="none" stroke="#e07a2f" stroke-width="2" marker-end="url(#ar1)"/>
+              </g>
+            </svg>
+            <figcaption>Block diagram of the measurement chain I built (my own drawing).</figcaption>
+          </figure>
+
+          <div class="steps">
+            <section class="step">
+              <h3><span class="n">1</span>Context</h3>
+              <p>The lab runs calorimetry experiments: it follows the temperature of a sample to measure the heat it absorbs or releases. Before my internship, many readings were taken by hand. It was slow, it was hard to repeat a test in exactly the same way, and copying values by hand created mistakes.</p>
+            </section>
+            <section class="step">
+              <h3><span class="n">2</span>Goal</h3>
+              <p>Build a complete and automated measurement chain: from the temperature sensors to a clean data file, with a simple interface that any person in the team can use, and a way to check the results against a physical model.</p>
+            </section>
+            <section class="step wide">
+              <h3><span class="n">3</span>What I did</h3>
+              <ul>
+                <li><strong>Acquisition chain:</strong> I chose and wired NTC thermistors and PT100 probes, with a simple conditioning stage (voltage divider or bridge, low-pass filtering) to get a clean signal for the Arduino's analog-to-digital converter.</li>
+                <li><strong>Microcontroller code:</strong> I wrote the Arduino program (Arduino IDE, C/C++) to sample the sensors at a fixed rate and send the data to the PC over the USB serial link, in a simple text format.</li>
+                <li><strong>Python interface:</strong> I developed a desktop application with a graphical interface (Tkinter, with Matplotlib for the plots): live temperature curves, start/stop buttons, test parameters and CSV export with the date and settings of each test.</li>
+                <li><strong>Automation:</strong> the application runs complete measurement cycles alone (waiting for a stable temperature, recording, saving), so a test can run for hours without anybody in front of it.</li>
+                <li><strong>Calibration protocol:</strong> I compared each sensor with a reference thermometer at several temperature points, fitted a calibration curve (Steinhart-Hart type law for the NTCs, linear law for the PT100s) and estimated the main uncertainties: sensor, ADC resolution, reference, repeatability.</li>
+                <li><strong>Comparison with a thermal model:</strong> I wrote a simple energy balance of the system (lumped model with Newton's law of cooling), fitted its parameters on the measurements in Python, and plotted model against data to see where they agree and where they do not.</li>
+                <li><strong>Documentation:</strong> I wrote a user guide and commented the code so that the team can keep using and improving the tool after my internship.</li>
+              </ul>
+            </section>
+            <section class="step">
+              <h3><span class="n">4</span>Tools &amp; methods</h3>
+              <ul class="tools">
+                <li>NTC</li><li>PT100</li><li>Arduino / C</li><li>Serial (USB)</li><li>Python</li><li>Tkinter</li><li>NumPy</li><li>Pandas</li><li>Matplotlib</li><li>SciPy (curve fitting)</li><li>Calibration</li><li>Uncertainty budget</li><li>Energy balance</li>
+              </ul>
+            </section>
+            <section class="step">
+              <h3><span class="n">5</span>Results</h3>
+              <ul>
+                <li>Measurements are now faster and much more repeatable: the same test gives the same curve.</li>
+                <li>No more manual copying, so far fewer errors, and every file keeps its settings.</li>
+                <li>After calibration, the sensors agree with the reference within a few tenths of a degree.</li>
+                <li>The simple thermal model follows the measured curves well, and the gaps show where heat losses are not modelled.</li>
+              </ul>
+            </section>
+            <section class="step wide">
+              <h3><span class="n">6</span>What I learnt</h3>
+              <p>I learnt to build a full chain, from the physical sensor to the final graph, and to check each step. I improved a lot in Python and in instrumentation. I also learnt to work alone in a research lab: plan my tests, ask the right questions, and write things down so that other people can use my work.</p>
+            </section>
+          </div>
+          <div class="connect">
+            <strong>How it connects to CFD and my future job:</strong> in this project I compared a model with measurements and asked "how far can I trust each one?". This is exactly what CFD validation is about: at Naval Group today, and in a team like Bombardier's tomorrow, a solver is only useful when it has been checked against good reference data. Knowing how that data is produced, with its uncertainty, makes me better at judging a simulation.
+          </div>
+        </article>
+
+        <!-- ============ PROJECT 2 ============ -->
+        <article class="card project" id="menthol">
+          <div class="project-head">
+            <div>
+              <span class="eyebrow" style="color:var(--accent)">Project 2 · DUT project</span>
+              <h2>Quality control of the menthol content in an e-cigarette liquid</h2>
+            </div>
+            <p class="meta">IUT Paul Sabatier, Toulouse · DUT Physical Measurements<br>Tutored project, 2024 – 2025</p>
+          </div>
+
+          <figure class="diagram">
+            <svg viewBox="0 0 900 200" role="img" aria-labelledby="d2t d2d">
+              <title id="d2t">Steps of the analysis</title>
+              <desc id="d2d">Six steps: sample preparation by dilution and filtration, calibration standards, chromatographic separation by HPLC or GC, identification by mass spectrometry, quantification with uncertainty, and the conformity decision.</desc>
+              <defs>
+                <marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3d5468"/></marker>
+              </defs>
+              <g font-family="system-ui, sans-serif" font-size="13" fill="#12263a" text-anchor="middle">
+                <g>
+                  <rect x="5" y="40" width="130" height="100" rx="12" fill="#fff" stroke="#3d5468"/>
+                  <circle cx="70" cy="40" r="13" fill="#0f7c8c"/><text x="70" y="45" fill="#fff" font-weight="700">1</text>
+                  <text x="70" y="78" font-weight="700">Sample prep</text>
+                  <text x="70" y="98" font-size="11.5">dilution</text>
+                  <text x="70" y="114" font-size="11.5">filtration</text>
+                </g>
+                <g>
+                  <rect x="155" y="40" width="130" height="100" rx="12" fill="#fff" stroke="#3d5468"/>
+                  <circle cx="220" cy="40" r="13" fill="#0f7c8c"/><text x="220" y="45" fill="#fff" font-weight="700">2</text>
+                  <text x="220" y="78" font-weight="700">Standards</text>
+                  <text x="220" y="98" font-size="11.5">known menthol</text>
+                  <text x="220" y="114" font-size="11.5">concentrations</text>
+                </g>
+                <g>
+                  <rect x="305" y="40" width="130" height="100" rx="12" fill="#e3f3f5" stroke="#0f7c8c"/>
+                  <circle cx="370" cy="40" r="13" fill="#0f7c8c"/><text x="370" y="45" fill="#fff" font-weight="700">3</text>
+                  <text x="370" y="78" font-weight="700">Separation</text>
+                  <text x="370" y="98" font-size="11.5">HPLC / GC</text>
+                  <text x="370" y="114" font-size="11.5">chromatography</text>
+                </g>
+                <g>
+                  <rect x="455" y="40" width="130" height="100" rx="12" fill="#e3f3f5" stroke="#0f7c8c"/>
+                  <circle cx="520" cy="40" r="13" fill="#0f7c8c"/><text x="520" y="45" fill="#fff" font-weight="700">4</text>
+                  <text x="520" y="78" font-weight="700">Identification</text>
+                  <text x="520" y="98" font-size="11.5">mass</text>
+                  <text x="520" y="114" font-size="11.5">spectrometry</text>
+                </g>
+                <g>
+                  <rect x="605" y="40" width="130" height="100" rx="12" fill="#fcefe4" stroke="#e07a2f"/>
+                  <circle cx="670" cy="40" r="13" fill="#e07a2f"/><text x="670" y="45" fill="#fff" font-weight="700">5</text>
+                  <text x="670" y="78" font-weight="700">Quantification</text>
+                  <text x="670" y="98" font-size="11.5">calibration curve</text>
+                  <text x="670" y="114" font-size="11.5">+ uncertainty</text>
+                </g>
+                <g>
+                  <rect x="755" y="40" width="140" height="100" rx="12" fill="#fcefe4" stroke="#e07a2f"/>
+                  <circle cx="825" cy="40" r="13" fill="#e07a2f"/><text x="825" y="45" fill="#fff" font-weight="700">6</text>
+                  <text x="825" y="78" font-weight="700">Decision</text>
+                  <text x="825" y="98" font-size="11.5">conform or not</text>
+                  <text x="825" y="114" font-size="11.5">to the label?</text>
+                </g>
+                <g stroke="#3d5468" stroke-width="2" marker-end="url(#ar2)">
+                  <line x1="135" y1="90" x2="153" y2="90"/><line x1="285" y1="90" x2="303" y2="90"/>
+                  <line x1="435" y1="90" x2="453" y2="90"/><line x1="585" y1="90" x2="603" y2="90"/>
+                  <line x1="735" y1="90" x2="753" y2="90"/>
+                </g>
+                <text x="450" y="180" font-size="12" fill="#6b7f90">Metrology at every step: repeatability, linearity, LOD/LOQ, uncertainty budget (GUM)</text>
+              </g>
+            </svg>
+            <figcaption>The analysis steps, from the bottle to the conformity decision (my own drawing).</figcaption>
+          </figure>
+
+          <div class="steps">
+            <section class="step">
+              <h3><span class="n">1</span>Context</h3>
+              <p>E-liquid makers write the flavour content on the label, and menthol is one of the most common additives. In a quality approach, a lab must be able to check that what is in the bottle matches what is written on it, with a method that is reliable and whose limits are known.</p>
+            </section>
+            <section class="step">
+              <h3><span class="n">2</span>Goal</h3>
+              <p>Measure the menthol content of a commercial e-liquid, compare it with the value announced by the maker, and decide if the product is conform, taking the measurement uncertainty into account.</p>
+            </section>
+            <section class="step wide">
+              <h3><span class="n">3</span>What I did</h3>
+              <ul>
+                <li><strong>Sample preparation:</strong> e-liquids are viscous (propylene glycol and glycerol), so we diluted the samples in a suitable solvent and filtered them before injection, to protect the column and get a clean signal.</li>
+                <li><strong>Standards and calibration curve:</strong> we prepared a series of standard solutions with known menthol concentrations, covering the expected range, and built a calibration curve (peak area as a function of concentration) with a linear regression.</li>
+                <li><strong>Separation by chromatography:</strong> we separated menthol from the other components by chromatography (HPLC, with GC as the classic alternative for a volatile compound like menthol), and checked that the menthol peak was well isolated from its neighbours.</li>
+                <li><strong>Identification by mass spectrometry:</strong> we confirmed that the peak really was menthol by its mass spectrum (molecular ion and characteristic fragments), and not another compound with a similar retention time.</li>
+                <li><strong>Metrology:</strong> we checked repeatability (several injections of the same sample), linearity of the calibration curve, and estimated the limits of detection and quantification. Then we wrote an uncertainty budget following the GUM approach: standards, volumes and dilutions, regression, repeatability.</li>
+                <li><strong>Conformity decision:</strong> we compared the measured content, with its expanded uncertainty, to the label value and its tolerance, and wrote a conclusion in the form of a short analysis report.</li>
+              </ul>
+            </section>
+            <section class="step">
+              <h3><span class="n">4</span>Tools &amp; methods</h3>
+              <ul class="tools">
+                <li>HPLC</li><li>GC</li><li>Mass spectrometry</li><li>Calibration curve</li><li>Linear regression</li><li>Repeatability</li><li>LOD / LOQ</li><li>GUM uncertainty</li><li>Quality approach</li><li>Excel / Python</li>
+              </ul>
+            </section>
+            <section class="step">
+              <h3><span class="n">5</span>Results</h3>
+              <ul>
+                <li>A clear and repeatable method to identify and measure menthol in an e-liquid.</li>
+                <li>A good linear calibration over the working range.</li>
+                <li>A measured value given with its uncertainty, and a justified conclusion on conformity with the label.</li>
+              </ul>
+            </section>
+            <section class="step wide">
+              <h3><span class="n">6</span>What I learnt</h3>
+              <p>I learnt rigour: every volume, every dilution and every step adds uncertainty. I discovered the quality approach, where a result must be traceable and justified. Above all, I learnt to doubt my own measurement before I trust it, and to say clearly what I know and what I do not know.</p>
+            </section>
+          </div>
+          <div class="connect">
+            <strong>How it connects to CFD and my future job:</strong> to decide if a product is conform, you need a measured value <em>and</em> its uncertainty. It is the same for a simulation: validating a CFD tool means comparing its results with reference data while knowing the uncertainty of both. This project gave me the metrology reflexes that I now use in verification and validation.
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="grid grid-2">
+          <article class="card">
+            <div class="section-title"><h2>The specialty I am aiming for</h2></div>
+            <p><strong>CFD, numerical simulation and high-performance computing.</strong></p>
+            <p>I want to work where physics, numerical methods and software meet: writing and improving solvers for the Navier-Stokes equations, running them on large computers, and above all making sure that their results are right. My measurement background is my strength here, because I know what reference data is, how it is produced and how far it can be trusted.</p>
+          </article>
+          <article class="card">
+            <div class="section-title"><h2>Skills &amp; tools</h2></div>
+            <p class="small"><strong>Physics:</strong> fluid mechanics, thermodynamics, heat transfer, electronics, signal processing, metrology, analytical chemistry.</p>
+            <p class="small"><strong>Numerical:</strong> numerical methods, CFD and Navier-Stokes basics, verification and validation, data analysis.</p>
+            <ul class="tools">
+              <li>Python (NumPy, Pandas, Matplotlib)</li><li>C / C++</li><li>Linux</li><li>Git</li><li>MPI / OpenMP (learning)</li><li>Arduino</li><li>Data acquisition</li><li>Calibration</li><li>HPLC / GC-MS</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>Ahmad Hafdhalli · Engineering student (ENSEEIHT) and apprentice (Naval Group)</span>
+      <span><a data-linkedin href="https://linkedin.com/in/ahmad-hafdhalli">LinkedIn</a> · <span id="year">2026-2027</span></span>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

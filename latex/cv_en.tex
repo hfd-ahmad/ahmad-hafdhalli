@@ -1,0 +1,249 @@
+
+%------------------------------------------------------------------------------
+% CV in Latex
+% Based on the original CV of Ahmad Hafdhalli
+%------------------------------------------------------------------------------
+
+\documentclass[A4,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{ragged2e}
+\usepackage{pdfpages}
+\usepackage{graphicx}
+\input{glyphtounicode}
+
+%-----FONT-------------------------------------------------------------
+
+\usepackage{palatino}
+
+%-----PAGE SETUP-------------------------------------------------------
+
+\addtolength{\oddsidemargin}{-1cm}
+\addtolength{\evensidemargin}{-1cm}
+\addtolength{\textwidth}{2cm}
+\addtolength{\topmargin}{-1.9cm}
+\addtolength{\textheight}{4.3cm}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0cm}
+
+%-----SECTIONS FORMATTING----------------------------------------------
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+%-----CUSTOM COMMANDS--------------------------------------------------
+
+\newcommand{\CVItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\CVSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \small#3 & \small #4 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\CVSubSubheading}[2]{
+  \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \text{\small#1} & \text{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\CVSubItem}[1]{\CVItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{
+  $\vcenter{\hbox{\tiny$\bullet$}}$
+}
+
+\newcommand{\CVSubHeadingListStart}{
+  \begin{itemize}[leftmargin=0.5cm, label={}]
+}
+\newcommand{\CVSubHeadingListEnd}{\end{itemize}}
+\newcommand{\CVItemListStart}{\begin{itemize}}
+\newcommand{\CVItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%------------------------------------------------------------------------------
+% CV STARTS HERE
+%------------------------------------------------------------------------------
+
+\begin{document}
+
+%-----HEADER-----------------------------------------------------------
+
+\begin{minipage}[c]{0.05\textwidth}
+\-\
+\end{minipage}
+\begin{minipage}[c]{0.2\textwidth}
+\begin{tikzpicture}
+    \clip (0,0) circle (1.5cm);
+    \node at (0,-.13) {
+      \includegraphics[width=3.1cm]{Ahmad.jpeg}
+    };
+\end{tikzpicture}
+\hfill\vline\hfill
+\end{minipage}
+\begin{minipage}[c]{0.4\textwidth}
+    \textbf{\Huge {Ahmad Hafdhalli}} \\ \vspace{5pt}
+
+    \textbf{\small Engineering apprentice in scientific computing and numerical simulation at Naval Group}\\[5pt]
+
+    \small{0668549962} \\
+    \href{mailto:hafdhallia@gmail.com}
+    {\underline{Hafdhallia@gmail.com}}\\
+    \href{https://linkedin.com/in/ahmad-hafdhalli}
+    {\underline{linkedin.com/in/ahmad-hafdhalli}}\\
+    \underline{Driving licence} (B)
+\end{minipage}
+
+%-----SUMMARY----------------------------------------------------------
+
+\begin{itemize}[leftmargin=0.5cm, label={}]
+    \item \justifying \small{
+    Engineering apprentice at Naval Group in scientific computing and
+    numerical simulation, admitted to ENSEEIHT in the
+    \textbf{Fluid Mechanics, Energy and Environment} programme.
+    With a DUT in Physical Measurements, I gained my first experience
+    at CNRS-LCC: Python tools, automation of calorimetric measurements,
+    data acquisition and thermal modelling. My background combines scientific
+    programming, instrumentation and physical analysis.
+    }
+\end{itemize}
+
+%-----EDUCATION--------------------------------------------------------
+
+\section{Education}
+\CVSubHeadingListStart
+
+\CVSubheading
+{Engineering degree $|$ \emph{Fluid Mechanics, Energy \& Environment}}
+{Sept. 2026 -- Sept. 2029}
+{ENSEEIHT}
+{Toulouse, France}
+
+\vspace{0.15cm}
+
+\CVSubheading
+{DUT in Physical Measurements}
+{Sept. 2023 -- June 2025}
+{IUT Paul Sabatier}
+{Toulouse, France}
+
+\CVSubHeadingListEnd
+
+\vspace{0.1cm}
+
+%-----WORK EXPERIENCE--------------------------------------------------
+
+\section{Work experience}
+\CVSubHeadingListStart
+
+\CVSubheading
+{Engineering apprentice -- Scientific computing and numerical simulation}
+{Sept. 2026 -- Sept. 2029}
+{Naval Group}
+{France}
+
+\vspace{0.1cm}
+
+\CVItemListStart
+
+\CVItem{Validation of CFD models for \textbf{compressible fluid mechanics} and of numerical methods}
+
+\CVItem{Verification and validation (\textbf{V\&V}): mesh convergence, comparison with reference data}
+
+\CVItemListEnd
+
+\CVSubheading
+{Internship: interface design and automation of calorimetric measurements}
+{April -- June 2025}
+{CNRS-LCC}
+{Toulouse, France}
+
+\vspace{0.15cm}
+
+\CVItemListStart
+
+\CVItem{Development of a Python tool for data acquisition, processing
+and thermal modelling of test benches}
+
+\CVItem{Use of \textbf{microcontrollers} and the Arduino IDE
+to acquire data from temperature sensors
+(\textbf{NTC thermistors}, \textbf{PT100}, etc.)}
+
+\CVItem{Set-up of a calibration protocol and comparison of experimental
+results with physical models, while managing the planning of the experiments}
+
+\CVItemListEnd
+
+\CVSubHeadingListEnd
+
+\vspace{0.1cm}
+
+%-----SKILLS-----------------------------------------------------------
+
+
+\section{Skills}
+\justifying
+\CVSubHeadingListStart
+
+\CVSubheading
+{Scientific programming}{}{Python (NumPy, Pandas, Matplotlib), C, automation and data processing}{}
+
+\CVSubheading
+{Modelling and analysis}{}{Thermal modelling, experimental data analysis and interpretation of results}{}
+
+\CVSubheading
+{Fluid mechanics and energy}{}{Knowledge gained in the engineering programme at ENSEEIHT}{}
+
+\CVSubheading
+{Instrumentation and measurement}{}{Data acquisition, temperature sensors (NTC, PT100), calibration}{}
+
+\CVSubheading
+{Technical tools}{}{Microcontrollers, Arduino IDE}{}
+
+\CVSubheading
+{HPC / CFD}{}{CFD and Navier-Stokes basics, numerical methods, Linux/HPC, basic MPI/OpenMP, Git, post-processing}{}
+
+\CVSubHeadingListEnd
+
+
+\vspace{0.1cm}
+
+%-----SOFT SKILLS------------------------------------------------------
+
+\section{Soft skills}
+\begin{itemize}[leftmargin=0.5cm, label={}]
+    \small{\item{
+      \textbf{Languages:} French (native), English (C1),
+      Spanish (A2)\\
+      \textbf{Basketball:} 5 years in a club\\
+      \textbf{Qualities:} Intuitive, curious, independent,
+      team player
+    }}
+\end{itemize}
+
+\clearpage
+
+%------------------------------------------------------------------------------
+\end{document}
