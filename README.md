@@ -41,4 +41,6 @@ E-portfolio CAM L3 FISA, semestre 5, module 1 (ENSEEIHT, 2026-2027). C'est un si
 - PC hardware : BornaKia, CC BY-SA 4.0
 - Manette : Evan-Amos, domaine public
 
+Logos (page Welcome) : Naval Group (Wikimedia Commons) et Toulouse INP-ENSEEIHT (site officiel enseeiht.fr), utilisés uniquement pour indiquer mon école et mon entreprise.
+
 Les schémas des projets sont des SVG dessinés pour ce site.
