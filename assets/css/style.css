@@ -188,7 +188,7 @@ main { display: block; }
 .inspirations { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 20px; }
 @media (max-width: 640px) { .inspirations { grid-template-columns: 1fr; } }
 .insp { text-align: center; }
-.insp a.avatar { display: inline-block; border-radius: 50%; margin-bottom: 12px; }
+.insp a.avatar { display: inline-block; border-radius: 50%; margin-bottom: 12px; text-decoration: none; }
 .insp .avatar img, .insp .avatar .initials {
   width: 120px; height: 120px; border-radius: 50%; object-fit: cover; border: 3px solid var(--accent-soft);
 }
