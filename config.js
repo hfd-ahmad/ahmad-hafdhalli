@@ -14,7 +14,7 @@ window.CONFIG = {
   // Pitch video: local file (e.g. "assets/video/pitch.mp4")
   // OR an unlisted YouTube link (https://youtu.be/... or https://www.youtube.com/watch?v=...).
   // Use ./add-pitch.sh to fill it automatically.
-  pitchVideo: "",
+  pitchVideo: "assets/video/pitch.mp4",
 
   // "My inspirations" (Career tab). photo = relative path (e.g. "assets/img/inspirations/bastien.jpg"),
   // leave it empty to show the initials instead.
